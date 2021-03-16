@@ -1,1 +1,1 @@
-Welcome to the birbcam wiki!
+[Roadmap](https://github.com/jdpdev/birbcam/wiki/Roadmap)
