@@ -1,3 +1,7 @@
+- [Releases](#released)
+- [In Development](#in-development)
+- [Future Plans](#future)
+
 # Released
 ## 1.0 Sparrow - Camera Essentials
 A simple version of the camera, requiring a fair amount of hand-holding.
